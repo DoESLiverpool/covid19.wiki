@@ -9,6 +9,7 @@
 ## 📦 Distribution
 * Iain Hennessy, Clinical Director from Alder Hey will distribute across the region. [Link](https://github.com/DoESLiverpool/covid19/issues/6#issuecomment-605025440)
 * We will keep a few around for independent GPs who do not have a centralised sourcing team. [Link](https://github.com/DoESLiverpool/covid19/issues/6#issuecomment-605147692) 
+
 ** We might need to setup some simple request form
 ** Someone will have to monitor the requests
 
