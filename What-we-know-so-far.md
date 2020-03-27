@@ -1,0 +1,23 @@
+## 🚚 Sourcing Material
+* We need more PETG, 0.07mm thickness. [Link](https://github.com/DoESLiverpool/covid19/issues/7#issuecomment-605049470)
+* Plan is to reach out to local firms who might have supply in their inventory 
+
+## ⚒️ Production
+* A plan is coming together for production hygiene. [Link](https://github.com/DoESLiverpool/covid19/issues/9)
+* Based on this UCLA research, Covid 19 is stable (lives) for only 3 days on plastics. [Link](https://www.sciencedaily.com/releases/2020/03/200320192755.htm)
+
+## 📦 Distribution
+* Iain Hennessy, Clinical Director from Alder Hey will distribute across the region. [Link](https://github.com/DoESLiverpool/covid19/issues/6#issuecomment-605025440)
+* We will keep a few around for independent GPs who do not have a centralised sourcing team. [Link](https://github.com/DoESLiverpool/covid19/issues/6#issuecomment-605147692) 
+** We might need to setup some simple request form
+** Someone will have to monitor the requests
+
+## 💸 Costs
+* Not yet clear who is going to cover the material costs of this operation. 
+* Some ideas knocking around for chasing a grant led by Max Zadow. 
+* Crowd fund also an idea. 
+* Should reach out to Iain Hennessy, Clinical Director from Alder Hey to see if procurement teams can throw us a lifeline 
+
+## 🎤 Marketing
+* Not explaining what we are doing to the outside world at this point. 
+* We have a small supply and are seeing enough requests through our link at Alder Hey and informal requests from friends who work on the frontline in healthcare.  
