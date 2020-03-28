@@ -5,6 +5,7 @@
 ## ⚒️ Production
 * A plan is coming together for production hygiene. [Link](https://github.com/DoESLiverpool/covid19/issues/9)
 * Based on this UCLA research, Covid 19 is stable (lives) for only 3 days on plastics. [Link](https://www.sciencedaily.com/releases/2020/03/200320192755.htm)
+* 8 NHS doctors think the optimal design would be for the visors to cover their face all the way down to their chin [Link](https://github.com/DoESLiverpool/covid19/issues/11#issue-589531876)
 
 ## 📦 Distribution
 * Iain Hennessy, Clinical Director from Alder Hey will distribute across the region. [Link](https://github.com/DoESLiverpool/covid19/issues/6#issuecomment-605025440)
