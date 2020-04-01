@@ -15,11 +15,11 @@
 ** Someone will have to monitor the requests
 
 ## 💸 Costs
-* [A £10,000 crowdfunder has been launched on GoFundMe](https://www.gofundme.com/f/get-visors-into-the-hands-of-healthcare-workers)
+* [A £10,000 crowdfunder has been launched on GoFundMe.](https://www.gofundme.com/f/get-visors-into-the-hands-of-healthcare-workers)
 * Not yet clear who is going to cover the material costs of this operation. 
 * Some ideas knocking around for chasing a grant led by Max Zadow. 
 * Should reach out to Iain Hennessy, Clinical Director from Alder Hey to see if procurement teams can throw us a lifeline 
 
 ## 🎤 Marketing
-* Not explaining what we are doing to the outside world at this point. 
+* Work has started on a website – [here’s the website](https://ppe.doesliverpool.com/), and [here’s the discussion thread about it](https://github.com/DoESLiverpool/covid19/issues/35).
 * We have a small supply and are seeing enough requests through our link at Alder Hey and informal requests from friends who work on the frontline in healthcare.  
