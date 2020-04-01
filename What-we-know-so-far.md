@@ -3,16 +3,14 @@
 * Plan is to reach out to local firms who might have supply in their inventory 
 
 ## ⚒️ Production
-* A plan is coming together for production hygiene. [Link](https://github.com/DoESLiverpool/covid19/issues/9)
-* Based on this UCLA research, Covid 19 is stable (lives) for only 3 days on plastics. [Link](https://www.sciencedaily.com/releases/2020/03/200320192755.htm)
-* 8 NHS doctors think the optimal design would be for the visors to cover their face all the way down to their chin [Link](https://github.com/DoESLiverpool/covid19/issues/11#issue-589531876)
+* [A plan is coming together for production hygiene.](https://github.com/DoESLiverpool/covid19/issues/9)
+* Based on [this UCLA research](https://www.sciencedaily.com/releases/2020/03/200320192755.htm), Covid 19 is stable (lives) for only 3 days on plastics.
+* [Feedback from 8 NHS doctors](https://github.com/DoESLiverpool/covid19/issues/11#issue-589531876) is that the optimal design would be for the visors to cover their face all the way down to their chin.
 
 ## 📦 Distribution
-* Iain Hennessy, Clinical Director from Alder Hey will distribute across the region. [Link](https://github.com/DoESLiverpool/covid19/issues/6#issuecomment-605025440)
-* We will keep a few around for independent GPs who do not have a centralised sourcing team. [Link](https://github.com/DoESLiverpool/covid19/issues/6#issuecomment-605147692) 
-
-** We might need to setup some simple request form
-** Someone will have to monitor the requests
+* Iain Hennessy, Clinical Director from Alder Hey [will distribute across the region](https://github.com/DoESLiverpool/covid19/issues/6#issuecomment-605025440).
+* [We will keep a few around for independent GPs](https://github.com/DoESLiverpool/covid19/issues/6#issuecomment-605147692) who do not have a centralised sourcing team.
+* We might need to setup some simple request form – although someone will have to monitor the requests.
 
 ## 💸 Costs
 * [A £10,000 crowdfunder has been launched on GoFundMe.](https://www.gofundme.com/f/get-visors-into-the-hands-of-healthcare-workers)
