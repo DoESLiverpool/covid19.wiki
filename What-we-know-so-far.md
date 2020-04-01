@@ -15,9 +15,9 @@
 ** Someone will have to monitor the requests
 
 ## 💸 Costs
+* [A £10,000 crowdfunder has been launched on GoFundMe](https://www.gofundme.com/f/get-visors-into-the-hands-of-healthcare-workers)
 * Not yet clear who is going to cover the material costs of this operation. 
 * Some ideas knocking around for chasing a grant led by Max Zadow. 
-* Crowd fund also an idea. 
 * Should reach out to Iain Hennessy, Clinical Director from Alder Hey to see if procurement teams can throw us a lifeline 
 
 ## 🎤 Marketing
