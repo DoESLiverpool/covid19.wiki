@@ -1,5 +1,5 @@
 ## 🚚 Sourcing Material
-* We need more PETG, 0.07mm thickness. [Link](https://github.com/DoESLiverpool/covid19/issues/7#issuecomment-605049470)
+* We need more PETG, 0.07mm thickness. [Here’s the discussion about materials.](https://github.com/DoESLiverpool/covid19/issues/7#issuecomment-605049470)
 * Plan is to reach out to local firms who might have supply in their inventory 
 
 ## ⚒️ Production
